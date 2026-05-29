@@ -1,5 +1,6 @@
 services:
   app:
+    user: "root"
     build: ./conf/web
     ports:
       - 8080:80

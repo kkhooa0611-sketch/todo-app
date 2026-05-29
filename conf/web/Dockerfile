@@ -38,7 +38,7 @@ RUN apt -y install \
 RUN pecl install imagick \
     && docker-php-ext-enable imagick
 
-RUN docker-php-ext-install pdo_pgsql zip
+RUN docker-php-ext-install pdo_pgsql pgsql pdo_mysql mysqli
 
 RUN a2enmod rewrite
 
